@@ -10,6 +10,9 @@ from youtube_rag.llm import load_llm
 
 from youtube_rag.rag_chain import create_rag_chain
 
+from dotenv import load_dotenv 
+
+load_dotenv()
 
 def prepare_video_rag(video_input: str):
 

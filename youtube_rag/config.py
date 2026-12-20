@@ -1,4 +1,8 @@
 """Central configuration for models and retrieval settings."""
+from dotenv import load_dotenv
+
+
+load_dotenv()
 
 LANGUAGES = ["en", "hi"]
 
