@@ -1,0 +1,11 @@
+youtube-transcript-api
+langchain
+langchain-community
+langchain-core
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+transformers
+accelerate
+torch
+sentence-transformers
